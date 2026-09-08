@@ -63,10 +63,6 @@ Spring Boot API + AI chatbot + anime recommendation UI.
 
 ---
 
-## 🤝 Connect With Me
-
-📩 **Email:** shajadshaik36@gmail.com  
-💼 **LinkedIn:** [[Your LinkedIn Profile]](https://linkedin.com/in/...)
 
 ---
 
